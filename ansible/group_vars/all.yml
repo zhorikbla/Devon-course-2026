@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/zhorikbla/devops-ci-app"
+app_tag: "fd1f29cfa21fd0f87b00f16802175defebe8f8fe"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
